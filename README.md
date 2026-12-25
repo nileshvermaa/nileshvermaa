@@ -5,10 +5,10 @@
 
 # Nilesh Verma
 
-### Cloud Specialist · Solutions Architect
+### GCP Cloud Solution Architect · Niveus Solutions
 
 <p>
-  <img alt="Cloud Specialist & Solutions Architect · AWS, GCP, Azure, Kubernetes, Terraform · open to senior cloud architecture roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=false&vCenter=true&width=560&height=36&lines=Designing+resilient+multi-cloud+platforms;AWS+%C2%B7+GCP+%C2%B7+Azure+%C2%B7+Kubernetes+%C2%B7+Terraform;Open+to+senior+cloud+architecture+roles" />
+  <img alt="From requirements to Google Cloud architecture · landing zones, migrations, platform automation · Kubernetes, Terraform, CI/CD" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2563EB&center=false&vCenter=true&width=600&height=36&lines=From+requirements+to+Google+Cloud+architecture;Landing+zones+%C2%B7+Migrations+%C2%B7+Platform+automation;Kubernetes+%C2%B7+Terraform+%C2%B7+CI%2FCD" />
 </p>
 
 <p>
@@ -21,15 +21,40 @@
 
 ## About
 
-Self-taught engineer who likes to build and break things. I bridge infrastructure
-engineering with solutions architecture — turning complex multi-cloud environments
-into clean, resilient, well-documented systems.
+I design Google Cloud solutions for enterprise customers. I came to architecture from
+the build side, with three years of Java microservices, CI/CD and platform work, so what I
+draw is something a team can deliver and run.
 
-- 🌏 &nbsp;Based in India · working across **AWS, GCP & Azure**
-- 🏢 &nbsp;Cloud Specialist at **Niveus Solutions**
-- 🎓 &nbsp;**MBA**, IIT Patna (2025–2027) · **B.E.**, NMIT Bengaluru (GPA 9.07)
-- 📝 &nbsp;Published a research paper with **Springer**
-- 💼 &nbsp;**Open to senior cloud / solutions architect roles**
+- ☁️ &nbsp;**GCP Cloud Solution Architect** at **Niveus Solutions**, a Google Cloud partner
+- 🧭 &nbsp;Lead with **Google Cloud**, and design across **AWS** and **Azure** when a customer needs it
+- 📜 &nbsp;Google Cloud **Associate Cloud Engineer** · AWS **Certified Solutions Architect**
+- 🎓 &nbsp;**MBA (Finance)**, IIT Patna (2025–2027) · **B.E. Information Science**, NMIT Bengaluru (GPA 9.07)
+- 📝 &nbsp;Co-author, *Predictive Pricing Model for Shared Economy Ride Applications* (**Springer**)
+
+---
+
+## What I Do
+
+| | |
+|---|---|
+| **Discovery & scoping** | Turn RFPs, BRDs and call notes into clear scope: what is delivered, what is assumed, what is out, and what triggers a change |
+| **Solution architecture** | Google Cloud landing zones and platform designs for enterprise customers |
+| **Migration** | Step-by-step playbooks for moving enterprise workloads to the cloud |
+| **Platform automation** | Terraform, Kubernetes and CI/CD, so environments are repeatable rather than hand-built |
+
+---
+
+## Selected Results
+
+From my time as an engineer at CloudFrame (2023–2026):
+
+| Result | How |
+|---|---|
+| **10M+ metrics a month, under 200 ms** | Designed the architecture and consumption logic of CodeNavigator |
+| **Deployments cut from 45 to under 18 minutes** | Jenkins and Docker pipelines for multi-module Java applications |
+| **20+ environments at once, 500+ runs a month** | Dynamic Jenkins pipeline with automatic PostgreSQL port allocation |
+| **About 40% fewer build failures** | One shared Maven BOM across 12+ Spring Boot microservices |
+| **1,000+ transactions a day, 99.9% uptime** | Modular payment gateway for the X402 protocol |
 
 ---
 
@@ -38,7 +63,7 @@ into clean, resilient, well-documented systems.
 **Cloud &amp; Infrastructure**
 
 <p>
-  <img alt="Cloud & infrastructure: AWS, GCP, Azure, Kubernetes, Terraform, Docker, Ansible, Linux" src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,terraform,docker,ansible,linux&perline=8" />
+  <img alt="Cloud & infrastructure: Google Cloud, AWS, Azure, Kubernetes, Terraform, Docker, Ansible, Linux" src="https://skillicons.dev/icons?i=gcp,aws,azure,kubernetes,terraform,docker,ansible,linux&perline=8" />
 </p>
 
 **DevOps &amp; CI/CD**
@@ -60,41 +85,55 @@ into clean, resilient, well-documented systems.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>☁️ Sandbox for CodeNavigator</h4>
-      <p>Cloud-native developer environment with dynamic, on-demand provisioning.</p>
+      <h4><a href="https://github.com/nileshvermaa/cloudcraft">☁️ CloudCraft Studio</a></h4>
+      <p>Draw a cloud architecture, send it up to 1M requests a second, and see where it fails and why. <a href="https://cloudcraft-smoky.vercel.app">Try it</a></p>
       <p>
-        <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-        <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+        <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+        <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ Dynamic Jenkins CI/CD Pipeline</h4>
-      <p>Multi-branch pipeline with Docker builds, SonarQube gates and auto-deploy.</p>
+      <h4><a href="https://github.com/nileshvermaa/effort-estimation">📐 EffortPilot</a></h4>
+      <p>Estimates front-end and back-end effort by learning from past effort sheets, and flags the rows a person should review.</p>
       <p>
-        <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
-        <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img alt="SonarQube" src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔍 Java Event-Driven Debugger</h4>
-      <p>Async event-processing debugger backend with first-class observability.</p>
+      <h4><a href="https://github.com/nileshvermaa/x402module">💳 X402 Spring Boot Starter</a></h4>
+      <p>Charge for any API endpoint using HTTP 402 Payment Required, without touching the controllers.</p>
       <p>
         <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img alt="Spring" src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-        <img alt="Apache Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+        <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🌐 NILESH.SYS Portfolio</h4>
-      <p>Retro hacker-aesthetic portfolio — multiple themes, terminal &amp; Matrix rain.</p>
+      <h4><a href="https://github.com/nileshvermaa/ai-video-generator">🎬 Reel MCP</a></h4>
+      <p>A remote MCP server that turns a prompt in the Claude app into a finished video.</p>
       <p>
-        <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        <img alt="MCP" src="https://img.shields.io/badge/MCP-111111?style=flat-square" />
         <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/nileshvermaa/pentest">🛡️ Sentinel</a></h4>
+      <p>Self-hosted web security testing platform for authorised engagements: proxy, repeater, intruder and scope control.</p>
+      <p>
+        <img alt="Security" src="https://img.shields.io/badge/Security-B91C1C?style=flat-square" />
+        <img alt="Self-hosted" src="https://img.shields.io/badge/Self--hosted-374151?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://nileshvermaa.github.io/website-templates/3d-assets/">🧊 3D Website Assets</a></h4>
+      <p>17 realistic, interactive 3D pieces, from a jet engine to a data centre. Each one is a single HTML tag.</p>
+      <p>
+        <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+        <img alt="WebGL" src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" />
       </p>
     </td>
   </tr>
